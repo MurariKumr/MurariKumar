@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="5" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-25T19:51:08 IST" name="Default suite" finished-at="2026-03-25T19:51:12 IST" duration-ms="4380">
+    <groups>
+    </groups>
+    <test started-at="2026-03-25T19:51:08 IST" name="Default test" finished-at="2026-03-25T19:51:12 IST" duration-ms="4380">
+      <class name="api.test.FirstTest">
+        <test-method signature="verifyCreateArticle()[pri:3, instance:api.test.FirstTest@549949be]" started-at="2026-03-25T19:51:08 IST" name="verifyCreateArticle" finished-at="2026-03-25T19:51:11 IST" duration-ms="3213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreateArticle -->
+        <test-method signature="verifyDeleteCreatedArticle()[pri:5, instance:api.test.FirstTest@549949be]" started-at="2026-03-25T19:51:11 IST" name="verifyDeleteCreatedArticle" finished-at="2026-03-25T19:51:12 IST" depends-on-methods="api.test.FirstTest.verifyCreateArticle" duration-ms="1123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDeleteCreatedArticle -->
+      </class> <!-- api.test.FirstTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

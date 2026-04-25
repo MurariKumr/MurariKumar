@@ -1,0 +1,10 @@
+{
+    "article": {
+        "title": "testArticle",
+        "description": "testTitle",
+        "body": "testDescription in paragraph",
+        "tagList": [
+            "testTag", "testDemoTag"
+        ]
+    }
+}
